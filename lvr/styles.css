@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #121212;
+    color: #fff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e1e1e;
+    padding: 15px 20px;
+    border-bottom: 2px solid #333;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+header .search input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #333;
+    outline: none;
+    background-color: #1e1e1e;
+    color: #fff;
+    transition: border-color 0.3s;
+}
+
+header .search input:focus {
+    border-color: #007bff;
+}
+
+header .version {
+    font-size: 0.9em;
+    color: #aaa;
+}
+
+aside {
+    width: 220px;
+    background-color: #1e1e1e;
+    position: fixed;
+    height: 100%;
+    padding-top: 80px; /* Adjusted for fixed header */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+    overflow-y: auto;
+}
+
+aside nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+aside nav ul li {
+    margin: 10px 0;
+}
+
+aside nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 15px;
+    display: block;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 1em;
+}
+
+aside nav ul li a.active, aside nav ul li a:hover {
+    background-color: #007bff;
+    transform: scale(1.05);
+}
+
+main {
+    margin-left: 240px;
+    padding: 100px 20px 20px; /* Adjusted for fixed header */
+}
+
+.alert {
+    background-color: #007bff;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.alert p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.content h2 {
+    margin-top: 0;
+    font-size: 2em;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.banner img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s;
+}
+
+.banner img:hover {
+    transform: scale(1.02);
+}
+
+/* Scrollbar styling */
+aside::-webkit-scrollbar {
+    width: 8px;
+}
+
+aside::-webkit-scrollbar-thumb {
+    background-color: #333;
+    border-radius: 5px;
+}
+
+aside::-webkit-scrollbar-thumb:hover {
+    background-color: #007bff;
+}
